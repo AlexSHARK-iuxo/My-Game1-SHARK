@@ -1,0 +1,20 @@
+images {
+  image: "/main/Assets/Sprites/Inimigo.png.png"
+}
+images {
+  image: "/main/Assets/Sprites/Ch\303\243o.png.png"
+  pivot_x: 0.495154
+  pivot_y: 0.480614
+}
+images {
+  image: "/main/Assets/Sprites/Item.png"
+  pivot_x: 0.470921
+  pivot_y: 0.587237
+}
+images {
+  image: "/main/Assets/Sprites/Player.png"
+}
+images {
+  image: "/main/Assets/Sprites/Fundo.png.png"
+}
+extrude_borders: 2

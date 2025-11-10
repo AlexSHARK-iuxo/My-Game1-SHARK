@@ -1,0 +1,362 @@
+name: "main"
+instances {
+  id: "Ch\303\243o"
+  prototype: "/main/chao.go"
+  position {
+    x: 0.471813
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o1"
+  prototype: "/main/chao.go"
+  position {
+    x: 32.471813
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o2"
+  prototype: "/main/chao.go"
+  position {
+    x: 64.47181
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o3"
+  prototype: "/main/chao.go"
+  position {
+    x: 96.47181
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o4"
+  prototype: "/main/chao.go"
+  position {
+    x: 128.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o5"
+  prototype: "/main/chao.go"
+  position {
+    x: 160.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o6"
+  prototype: "/main/chao.go"
+  position {
+    x: 160.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o7"
+  prototype: "/main/chao.go"
+  position {
+    x: 192.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o8"
+  prototype: "/main/chao.go"
+  position {
+    x: 305.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o9"
+  prototype: "/main/chao.go"
+  position {
+    x: 273.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o10"
+  prototype: "/main/chao.go"
+  position {
+    x: 241.47182
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o11"
+  prototype: "/main/chao.go"
+  position {
+    x: 337.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o12"
+  prototype: "/main/chao.go"
+  position {
+    x: 369.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o14"
+  prototype: "/main/chao.go"
+  position {
+    x: 416.4718
+    y: 15.428726
+  }
+}
+instances {
+  id: "Ch\303\243o15"
+  prototype: "/main/chao.go"
+  position {
+    x: 448.4718
+    y: 15.428726
+  }
+}
+instances {
+  id: "Ch\303\243o16"
+  prototype: "/main/chao.go"
+  position {
+    x: 480.4718
+    y: 15.428726
+  }
+}
+instances {
+  id: "Ch\303\243o17"
+  prototype: "/main/chao.go"
+  position {
+    x: 512.4718
+    y: 15.428726
+  }
+}
+instances {
+  id: "Ch\303\243o18"
+  prototype: "/main/chao.go"
+  position {
+    x: 273.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o19"
+  prototype: "/main/chao.go"
+  position {
+    x: 128.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o20"
+  prototype: "/main/chao.go"
+  position {
+    x: 448.4718
+    y: 15.428726
+  }
+}
+instances {
+  id: "Ch\303\243o21"
+  prototype: "/main/chao.go"
+  position {
+    x: 241.47182
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o22"
+  prototype: "/main/chao.go"
+  position {
+    x: 64.47181
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o23"
+  prototype: "/main/chao.go"
+  position {
+    x: 160.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o24"
+  prototype: "/main/chao.go"
+  position {
+    x: 160.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o25"
+  prototype: "/main/chao.go"
+  position {
+    x: 416.4718
+    y: 15.428726
+  }
+}
+instances {
+  id: "Ch\303\243o26"
+  prototype: "/main/chao.go"
+  position {
+    x: 480.4718
+    y: 15.428726
+  }
+}
+instances {
+  id: "Ch\303\243o27"
+  prototype: "/main/chao.go"
+  position {
+    x: 0.471813
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o29"
+  prototype: "/main/chao.go"
+  position {
+    x: 544.4718
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o30"
+  prototype: "/main/chao.go"
+  position {
+    x: 369.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o31"
+  prototype: "/main/chao.go"
+  position {
+    x: 305.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o32"
+  prototype: "/main/chao.go"
+  position {
+    x: 337.4718
+    y: 90.42873
+  }
+  rotation {
+    z: 0.012854658
+    w: 0.9999174
+  }
+}
+instances {
+  id: "Ch\303\243o33"
+  prototype: "/main/chao.go"
+  position {
+    x: 32.471813
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o34"
+  prototype: "/main/chao.go"
+  position {
+    x: 96.47181
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o35"
+  prototype: "/main/chao.go"
+  position {
+    x: 192.47182
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o36"
+  prototype: "/main/chao.go"
+  position {
+    x: 576.4718
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o37"
+  prototype: "/main/chao.go"
+  position {
+    x: 608.4718
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o38"
+  prototype: "/main/chao.go"
+  position {
+    x: 640.4718
+    y: 15.428725
+  }
+}
+instances {
+  id: "Ch\303\243o39"
+  prototype: "/main/chao.go"
+  position {
+    x: 672.4718
+    y: 15.428725
+  }
+}
+instances {
+  id: "Player"
+  prototype: "/main/Player.go"
+  position {
+    x: 59.819714
+    y: 62.377644
+  }
+}
+instances {
+  id: "Inimigo"
+  prototype: "/main/Assets/Inimigo.go"
+  position {
+    x: 601.0
+    y: 60.0
+  }
+}
+scale_along_z: 0
